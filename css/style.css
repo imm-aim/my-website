@@ -1,0 +1,167 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+body {
+    background-color: #f5f6fa;
+    color: #212529;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #192d47;
+}
+
+.navbar-brand {
+    font-size: 22px;
+}
+
+.nav-link {
+    color: #cbd5e1;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white;
+}
+
+.hero {
+    background-color: #214edb;
+}
+
+.event-card {
+    border: 1px solid #dedede;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.event-icon {
+    height: 110px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.event-icon img {
+    display: block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.icon-blue   { 
+    background-color: #dce9ff; 
+    color: #2455e8; 
+}
+.icon-purple { 
+    background-color: #eee7ff; 
+    color: #7138d9; 
+}
+.icon-green  { 
+    background-color: #dcfce7; 
+    color: #15803d; 
+}
+.icon-red    { 
+    background-color: #fee2e2; 
+    color: #dc2626; 
+}
+.icon-yellow { 
+    background-color: #fef3c7; 
+    color: #b45309; 
+}
+.icon-cyan   { 
+    background-color: #cffafe; 
+    color: #0e7490; 
+}
+
+.event-card .card-body {
+    padding: 12px;
+}
+
+.event-card .card-title {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.event-card .card-text {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.event-date {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+
+/*статусы(Badge)*/
+
+.status-open {
+    background-color: #d9f2df;
+    color: #198754;
+}
+
+.status-limited {
+    background-color: #fde2d8;
+    color: #b54720;
+}
+
+.status-soon {
+    background-color: #e2e8f0;
+    color: #475569;
+}
+
+.status-finished {
+    background-color: #e5e7eb;
+    color: #6b7280;
+}
+
+.event-card .btn {
+    background-color: #3457bd;
+    border-color: #3457bd;
+}
+
+.event-card .btn:hover {
+    background-color: #26449e;
+}
+
+
+/*Accordion*/
+
+.accordion-button:not(.collapsed) {
+    background-color: #dce9ff;
+    color: #192d47;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem rgba(33, 78, 219, 0.25);
+}
+
+
+.footer {
+    background-color: #192d47;
+}
+
+.footer-text {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.footer-link {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-line {
+    border-color: #475569;
+}

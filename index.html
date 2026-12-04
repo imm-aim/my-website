@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IT Campus — Афиша IT-мероприятий</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#home">
+                &lt;/&gt; IT Campus
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#events">Мероприятия</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">Вопросы</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">О проекте</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacts">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <header class="hero text-center text-white py-5" id="home">
+        <div class="container">
+
+            <h1 class="display-5 fw-bold">Твой старт в мире IT</h1>
+
+            <p class="lead mt-3">
+                Хакатоны, мастер-классы и соревнования для студентов
+            </p>
+
+            <div class="mt-4">
+                <a href="#events" class="btn btn-light btn-lg me-2">
+                    Смотреть мероприятия
+                </a>
+
+                <a href="#about" class="btn btn-outline-light btn-lg">
+                    Узнать больше
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="container mt-4">
+
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <strong>Отличные новости!</strong>
+            Регистрация на новые мероприятия открыта!
+
+            <button type="button" class="btn-close"
+                data-bs-dismiss="alert" aria-label="Закрыть">
+            </button>
+        </div>
+
+        <div class="alert alert-warning" role="alert">
+            <strong>Внимание!</strong>
+            Количество мест на некоторые мероприятия ограничено.
+        </div>
+
+
+        <section id="events" class="mt-5 mb-5">
+
+            <h2 class="text-center fw-bold mb-4">Предстоящие мероприятия</h2>
+
+            <div class="row g-3">
+
+                <!-- IT Hackathon -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-icon icon-blue">
+                            <img src="images/code.svg" alt="Программирование">
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge rounded-pill status-open align-self-start">
+                                Регистрация открыта
+                            </span>
+
+                            <h5 class="card-title mt-2">IT Hackathon</h5>
+
+                            <p class="card-text text-muted">
+                                Хакатон<br>
+                                Командная разработка IT-проектов.
+                            </p>
+
+                            <p class="event-date">15 декабря 2026 г.</p>
+
+                            <button class="btn btn-primary mt-auto"
+                                data-bs-toggle="modal"
+                                data-bs-target="#eventModal"
+                                data-title="IT Hackathon"
+                                data-status="open"
+                                data-conditions="Участники разрабатывают собственные IT-проекты в командах по 3–5 человек. Участие бесплатное."
+                                data-requirements="Базовые знания программирования, умение работать в команде."
+                                data-registration="Для участия необходимо заполнить регистрационную форму до 10 декабря.">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Workshop -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-icon icon-purple">
+                            <img src="images/brain.svg" alt="Искусственный интеллект">
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge rounded-pill status-limited align-self-start">
+                                Мало мест
+                            </span>
+
+                            <h5 class="card-title mt-2">AI Workshop</h5>
+
+                            <p class="card-text text-muted">
+                                Мастер-класс<br>
+                                Практикум по искусственному интеллекту.
+                            </p>
+
+                            <p class="event-date">18 декабря 2026 г.</p>
+
+                            <button class="btn btn-primary mt-auto"
+                                data-bs-toggle="modal"
+                                data-bs-target="#eventModal"
+                                data-title="AI Workshop"
+                                data-status="limited"
+                                data-conditions="Практическое занятие по основам машинного обучения. Количество мест ограничено — 30 человек."
+                                data-requirements="Ноутбук, знание основ Python."
+                                data-registration="Регистрация открыта до 15 декабря или до заполнения всех мест.">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Code Battle -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-icon icon-green">
+                            <img src="images/trophy.svg" alt="Кубок">
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge rounded-pill status-open align-self-start">
+                                Регистрация открыта
+                            </span>
+
+                            <h5 class="card-title mt-2">Code Battle</h5>
+
+                            <p class="card-text text-muted">
+                                Программирование<br>
+                                Соревнование по решению алгоритмических задач.
+                            </p>
+
+                            <p class="event-date">20 декабря 2026 г.</p>
+
+                            <button class="btn btn-primary mt-auto"
+                                data-bs-toggle="modal"
+                                data-bs-target="#eventModal"
+                                data-title="Code Battle"
+                                data-status="open"
+                                data-conditions="Индивидуальное соревнование на время. Побеждает тот, кто решит больше задач."
+                                data-requirements="Знание алгоритмов и любого языка программирования."
+                                data-registration="Для участия необходимо зарегистрироваться до 18 декабря.">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SQL Challenge -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-icon icon-red">
+                            <img src="images/database.svg" alt="База данных">
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge rounded-pill status-open align-self-start">
+                                Регистрация открыта
+                            </span>
+
+                            <h5 class="card-title mt-2">SQL Challenge</h5>
+
+                            <p class="card-text text-muted">
+                                Базы данных<br>
+                                Практические задания по работе с SQL.
+                            </p>
+
+                            <p class="event-date">25 декабря 2026 г.</p>
+
+                            <button class="btn btn-primary mt-auto"
+                                data-bs-toggle="modal"
+                                data-bs-target="#eventModal"
+                                data-title="SQL Challenge"
+                                data-status="open"
+                                data-conditions="Участники решают практические задачи по написанию SQL-запросов. Можно участвовать индивидуально."
+                                data-requirements="Знание основ SQL (SELECT, JOIN, GROUP BY)."
+                                data-registration="Регистрация через форму на сайте до 23 декабря.">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Design Contest -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-icon icon-yellow">
+                            <img src="images/design.svg" alt="Веб-дизайн">
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge rounded-pill status-soon align-self-start">
+                                Скоро
+                            </span>
+
+                            <h5 class="card-title mt-2">Web Design Contest</h5>
+
+                            <p class="card-text text-muted">
+                                Веб-дизайн<br>
+                                Конкурс на лучший дизайн веб-сайта.
+                            </p>
+
+                            <p class="event-date">10 января 2027 г.</p>
+
+                            <button class="btn btn-primary mt-auto"
+                                data-bs-toggle="modal"
+                                data-bs-target="#eventModal"
+                                data-title="Web Design Contest"
+                                data-status="soon"
+                                data-conditions="Участники создают дизайн-макет сайта на заданную тему. Работы оценивает жюри."
+                                data-requirements="Знание основ веб-дизайна, HTML и CSS будут плюсом."
+                                data-registration="Регистрация откроется в декабре. Следите за обновлениями на сайте.">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IT Meetup -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-icon icon-cyan">
+                            <img src="images/users.svg" alt="Люди">
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge rounded-pill status-finished align-self-start">
+                                Завершено
+                            </span>
+
+                            <h5 class="card-title mt-2">IT Meetup</h5>
+
+                            <p class="card-text text-muted">
+                                Встреча специалистов<br>
+                                Обмен опытом и обсуждение современных технологий.
+                            </p>
+
+                            <p class="event-date">5 ноября 2026 г.</p>
+
+                            <button class="btn btn-primary mt-auto"
+                                data-bs-toggle="modal"
+                                data-bs-target="#eventModal"
+                                data-title="IT Meetup"
+                                data-status="finished"
+                                data-conditions="Неформальная встреча IT-специалистов и студентов с докладами и обсуждениями."
+                                data-requirements="Ограничений не было, приглашались все желающие."
+                                data-registration="Мероприятие завершено, регистрация закрыта.">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- faq -->
+        <section id="faq" class="mt-5 mb-5">
+
+            <h2 class="text-center fw-bold mb-4">Часто задаваемые вопросы</h2>
+
+            <div class="accordion" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faqHeading1">
+                        <button class="accordion-button" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqCollapse1"
+                            aria-expanded="true"
+                            aria-controls="faqCollapse1">
+                            Кто может участвовать в мероприятиях?
+                        </button>
+                    </h2>
+                    <div id="faqCollapse1" class="accordion-collapse collapse show"
+                        aria-labelledby="faqHeading1"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            В мероприятиях могут участвовать все студенты, которые интересуются IT,
+                            независимо от курса и специальности.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faqHeading2">
+                        <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqCollapse2"
+                            aria-expanded="false"
+                            aria-controls="faqCollapse2">
+                            Необходимо ли иметь опыт программирования?
+                        </button>
+                    </h2>
+                    <div id="faqCollapse2" class="accordion-collapse collapse"
+                        aria-labelledby="faqHeading2"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Не для всех мероприятий. Для хакатонов и соревнований нужны базовые знания,
+                            а мастер-классы подойдут и новичкам. Требования указаны в окне «Подробнее».
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faqHeading3">
+                        <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqCollapse3"
+                            aria-expanded="false"
+                            aria-controls="faqCollapse3">
+                            Как зарегистрироваться на мероприятие?
+                        </button>
+                    </h2>
+                    <div id="faqCollapse3" class="accordion-collapse collapse"
+                        aria-labelledby="faqHeading3"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Нажмите кнопку «Подробнее» на карточке мероприятия, прочитайте условия
+                            и нажмите «Зарегистрироваться».
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faqHeading4">
+                        <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqCollapse4"
+                            aria-expanded="false"
+                            aria-controls="faqCollapse4">
+                            Участие платное?
+                        </button>
+                    </h2>
+                    <div id="faqCollapse4" class="accordion-collapse collapse"
+                        aria-labelledby="faqHeading4"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Нет, все мероприятия платформы IT Campus для студентов бесплатные.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="about" class="mt-5 mb-5">
+            <h2>О проекте</h2>
+            <p>
+                IT Campus — площадка для студентов, которые хотят
+                развивать навыки программирования, знакомиться
+                с современными технологиями и участвовать в
+                IT-мероприятиях.
+            </p>
+        </section>
+
+    </main>
+
+
+    <!-- модальное окно -->
+    <div class="modal fade" id="eventModal" tabindex="-1"
+        aria-labelledby="eventModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="eventModalTitle">Название мероприятия</h5>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+
+                <div class="modal-body">
+                    <h6 class="fw-bold">Условия участия</h6>
+                    <p id="modalConditions"></p>
+
+                    <h6 class="fw-bold">Требования к участникам</h6>
+                    <p id="modalRequirements"></p>
+
+                    <h6 class="fw-bold">Регистрация</h6>
+                    <p id="modalRegistration" class="mb-0"></p>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success" id="modalRegisterBtn">
+                        Зарегистрироваться
+                    </button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Закрыть
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer text-white pt-5 pb-3" id="contacts">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- О проекте -->
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold">&lt;/&gt; IT Campus</h5>
+                    <p class="footer-text">
+                        Афиша IT-мероприятий для студентов: хакатоны,
+                        мастер-классы и соревнования.
+                    </p>
+                </div>
+
+                <!-- Навигация -->
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold">Навигация</h5>
+                    <ul class="list-unstyled footer-text">
+                        <li><a href="#home" class="footer-link">Главная</a></li>
+                        <li><a href="#events" class="footer-link">Мероприятия</a></li>
+                        <li><a href="#faq" class="footer-link">Вопросы</a></li>
+                        <li><a href="#about" class="footer-link">О проекте</a></li>
+                    </ul>
+                </div>
+
+                <!-- Контакты -->
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold">Контакты</h5>
+                    <ul class="list-unstyled footer-text">
+                        <li>
+                            Email:
+                            <a href="mailto:info@itcampus.kz" class="footer-link">info@itcampus.kz</a>
+                        </li>
+                        <li>
+                            Telegram:
+                            <a href="#" class="footer-link">@itcampus</a>
+                        </li>
+                        <li>
+                            Instagram:
+                            <a href="#" class="footer-link">@itcampus</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <hr class="footer-line">
+
+            <p class="text-center footer-text mb-0">
+                © 2026 IT Campus. Автор проекта: Имя Фамилия
+            </p>
+
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
