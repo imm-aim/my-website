@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Страница не найдена | IT Campus</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            text-align: center;
+        }
+
+        .error-container {
+            padding: 30px 20px;
+            max-width: 600px;
+        }
+
+        .error-code {
+            font-size: clamp(100px, 25vw, 180px);
+            font-weight: bold;
+            color: #0d6efd;
+            line-height: 1;
+            margin: 0;
+        }
+
+        .error-icon {
+            font-size: 65px;
+            margin: 20px 0;
+        }
+
+        h2 {
+            color: #212529;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #6c757d;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .home-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #0d6efd;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+
+        .home-button:hover {
+            background: #0a58ca;
+            color: white;
+        }
+
+        @media (max-width: 480px) {
+            .error-container {
+                padding: 20px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="error-container">
+        <div class="error-icon">🔍</div>
+
+        <h1 class="error-code">404</h1>
+
+        <h2>Страница не найдена</h2>
+
+        <p>
+            К сожалению, такой страницы не существует
+            или она была перемещена.
+        </p>
+
+        <a href="/my-website/" class="home-button">
+            Вернуться на главную
+        </a>
+    </main>
+
+</body>
+</html>
